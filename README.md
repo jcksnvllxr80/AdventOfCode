@@ -1,3 +1,3 @@
 # Advent of Code
 
- [Solve puzzles.Learn. Have fun.](https://adventofcode.com/)
+ [Solve puzzles. Learn. Have fun.](https://adventofcode.com/)
