@@ -1,3 +1,5 @@
+import time
+
 def find_sum_of_invalid_ids_in_range_same_number_twice(start, end):
     print(f'Finding invalid IDs in range (twice): {start}-{end}')
     sum = 0
@@ -64,4 +66,10 @@ def main():
 
 
 if __name__ == "__main__":
+    start_time = time.time()
+
     main()
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Execution time: {elapsed_time:.4f} seconds")

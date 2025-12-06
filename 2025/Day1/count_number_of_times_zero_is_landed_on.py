@@ -1,4 +1,5 @@
 import re
+import time
 
 rotations = []
 position = last_position = 50
@@ -9,7 +10,7 @@ total_times_passed_zero = 0
 def main():
   global position, last_position, number_of_times_zero_landed_on, total_times_passed_zero
 
-  with open("aoc_doorlock_code.txt", "r") as file:
+  with open("2025/day1/aoc_doorlock_code.txt", "r") as file:
     rotations = file.readlines()
 
   for line in rotations:
@@ -50,4 +51,10 @@ def main():
   print(f"Advent Of Code: Day 1 / Answer 2: Total number of times zero was passed: {total_times_passed_zero}")
 
 if __name__ == "__main__":
-  main()
+    start_time = time.time()
+
+    main()
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Execution time: {elapsed_time:.4f} seconds")

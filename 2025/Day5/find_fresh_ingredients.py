@@ -8,6 +8,7 @@
     5. iterate through the available_ingredients list and check if each item is in the fresh_ingredients set
     6. count the number of available_fresh_ingredients that are in the set and print the number
 """
+import time
 
 input_file_path = "2025/Day5/ingredients-ranges-and-all-ingredients.txt"
 available_ingredients = []
@@ -88,4 +89,10 @@ def main():
 
 
 if __name__ == "__main__":
+    start_time = time.time()
+
     main()
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Execution time: {elapsed_time:.4f} seconds")

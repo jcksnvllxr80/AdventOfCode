@@ -8,6 +8,7 @@ for each line, for each character in line,
   create a running total of the counts from the second function
 print the total as the result
 """
+import time
 
 POSSIBLE_SURROUNDING_POSITIONS = [
     (-1, -1), (-1, 0), (-1, 1),
@@ -83,4 +84,10 @@ def main():
 
 
 if __name__ == "__main__":
+    start_time = time.time()
+
     main()
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Execution time: {elapsed_time:.4f} seconds")

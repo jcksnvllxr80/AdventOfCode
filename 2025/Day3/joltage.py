@@ -8,6 +8,7 @@
         d. concatenate the two max digits found and print and return the result from a function
     4. print the final sum
 """
+import time
 
 def find_largest_two_concatenated_digits(line: str) -> int:
     first_max = max(line[:-1])
@@ -60,4 +61,10 @@ def main():
 
 
 if __name__ == "__main__":
+    start_time = time.time()
+
     main()
+
+    end_time = time.time()
+    elapsed_time = end_time - start_time
+    print(f"Execution time: {elapsed_time:.4f} seconds")
