@@ -6,6 +6,10 @@
 
 ## Result
 
+### 2025
+
+![2025](img/2025_aoc.png)
+
  You help the Elves decorate the Christmas trees with all 24 stars! Now, the Elves will have plenty of time to prepare for Christmas, and you get a well-deserved break.
 
 Congratulations! You've finished every puzzle in Advent of Code 2025! I hope you had as much fun solving them as I had making them for you. I'd love to hear about your adventure; you can get in touch with me via contact info on my website or through Bluesky or Mastodon.
